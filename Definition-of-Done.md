@@ -1,12 +1,11 @@
-- Alle Tasks sind erledigt.
-- Alle Akzeptanzkriterien werden erfüllt.
-- Der Code ist vollständig implementiert.
-- Der Code ist verständlich: Sinnvolle Variablennamen (CSS in BEM-Style) wurden verwendet und bei Bedarf sinnvolle Kommentare eingefügt.
-- Das Design wurde im Dark- und Light-Modus umgesetzt und getestet.
-- Das Design wurde für Mobile Endgeräte, Tablet und Desktop umgesetzt und getestet.
-- Das Design und die Funktionalität wurde in den gängigen Browsern getestet (z.B. Firefox, Chrome, Safari)
+- All (sub-) tasks are done
+- All acceptance criteria are met
+- The code is well implemented, e.g. passes the lint tests, uses BEM-CSS, variable names are meaningful, documented in-code where necessary, ...
+- The light- and dark-theme are both supported and tested
+- The design was implemented and is responsive for all devices and screen sizes 
+- The application was tested in the most commonly used browsers (e.g. Chrome, Firefox, Safari)
 
-- Die bisherigen Tests laufen weiterhin ohne Problem durch.
-- Neue Tests wurden geschrieben, die den Code abdecken. 
+- All existing tests are (still) passing
+- New tests were introduced for new features
 
-- Ein Code Review wurde durchgeführt.
+- Someone reviewed the code before it got merged into our `main` branch
