@@ -63,6 +63,7 @@ After running `yarn start`, React will compile and build your application. It wi
 
     The build script will automatically search for all needed docker images, build them if they're missing and the deployment script will deploy all kubernetes resources afterwards.
     ```bash
+    $ cd deployment
     $ sh build.sh
     $ sh deploy.sh
     ```
@@ -101,6 +102,7 @@ On MacOS and Windows machines you could also use the Docker Desktop application 
 
     The build script will automatically search for all needed docker images, build them if they're missing and the deployment script will deploy all kubernetes resources afterwards.
     ```bash
+    $ cd deployment
     $ sh build.sh
     $ sh deploy.sh
     ```
