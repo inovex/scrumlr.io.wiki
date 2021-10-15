@@ -1,1 +1,0 @@
-# Scrumlr Tech Stack
