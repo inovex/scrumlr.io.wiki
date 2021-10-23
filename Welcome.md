@@ -10,7 +10,7 @@ We think that at least every development team, which is working by the principle
 
 ## Our team
 
-What started as a challenge for two friends in Nuremberg - who thought they could develop a better tool than many many competitors during the course of a single summer evening - has grown into a widely popular application. Thanks to [inovex](https://www.inovex.de/), teams of highly motivated students will continue to work on new features, improve their skills within fields like modern web technologies or user experience design, while we'll be able to keep Scrumlr open source and available for everybody.
+What started as a challenge for two friends in Nuremberg - who thought they could develop a better tool than many many competitors during the course of a single summer evening - has grown into a widely popular application. Thanks to [inovex](https://www.inovex.de/), a team of highly motivated students will continue to work on new features, improve their skills within fields like modern web technologies or user experience design, while we'll be able to keep Scrumlr open source and available for everybody.
 
 Anyone of you is invited to join our team, develop new features, report or fix issues and, most importantly, contribute to build a tool with the most important ingredient software should have: ❤️
 
