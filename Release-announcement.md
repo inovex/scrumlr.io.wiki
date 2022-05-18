@@ -14,7 +14,7 @@ This decision is heavily influenced by our former scrum master, who is very resp
 
 ## What has changed?
 
-Let's keep it short and raise your excitement to start exploring [beta.scrumlr.io](https://beta.scrumlr.io). Just keep in mind that things might change more frequently there and you may find some bugs, that we haven't found yet. We will try to keep you informed and describe all changes that we've made in [our releases](https://github.com/inovex/scrumlr.io/releases) and will not spend time to document those changes to e.g. visitor dialogs. Yet we think that it's time that you can adopt your team to the new platform.
+Let's keep it short and raise your excitement to start exploring [beta.scrumlr.io](https://beta.scrumlr.io). Just keep in mind that things might change more frequently there and you may find some bugs, that we haven't found yet. We will try to keep you informed and describe all changes that we've made in [our releases](https://github.com/inovex/scrumlr.io/releases) and will not spend time to document those changes in e.g. visitor dialogs. Yet we think that it's time that you can adopt your team to the new platform.
 
 Our main goal was to add more flexibility and options to use the application on your preferred terms. For example we got rid of the meeting phases and now you can start multiple votings anytime you want. As a moderator you can also add or delete columns and and decide what should be visible to the participants of a session at any time. But, let's stop here. We are very interested in our feedback and whether all of our features will be discovered by you and how intuitive you will find them. 
 
