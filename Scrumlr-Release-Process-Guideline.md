@@ -39,4 +39,4 @@ Do not include changes that have no direct impact on the end user, such as inter
 Before publishing, confirm that you have checked the `Set as the latest release` option. This will tag the new release as the most current version in the repository.
 
 **Step 7: Publish the Release**<br>
-Review all the information for accuracy and completeness. Once verified, click on the Publish release button to make the release live.
+Review all the information for accuracy and completeness. Once verified, click on the Publish release button to make the release live. The images will be built automatically by our CI/CD pipeline upon publish.
